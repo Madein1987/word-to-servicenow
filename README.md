@@ -2,6 +2,8 @@
 
 Convertissez un document Word (.docx) en HTML à coller dans le mode source d’un article ServiceNow.
 
+[Ouvrir l’aperçu interactif de l’article « Réserver une salle de réunion »](https://madein1987.github.io/word-to-servicenow/)
+
 ## Convertisseur Python
 
 [Télécharger l’application Python (.zip)](https://raw.githubusercontent.com/Madein1987/word-to-servicenow/main/Convertisseur-ServiceNow.zip)
